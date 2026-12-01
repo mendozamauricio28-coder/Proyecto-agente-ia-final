@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+artefactos/
+dataset_piezas_demo/
+venv/
+.venv/
+.env
